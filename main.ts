@@ -1,5 +1,5 @@
 // Your Alarm Clock Writes Your Excuse Note — make.fun entry
-// "Professionally Unconscious" (revision 1).
+// "Professionally Unconscious" (final, revision 2).
 // Parent live verify ~15:15 VN 26/12/2026: fee null, accepting,
 // entries_made 0, field 0, pot $2.00 USDC, 5 paid places,
 // opened 15:06 VN 26/12, R1 cutoff 03:07 VN 27/12, deadline
@@ -48,19 +48,23 @@
 // Draft v1 picked #1 for its concrete escalation and the
 // quotable "professionally unconscious", but it mostly blames
 // the owner, and criterion 3 wants the clock owning the
-// blame. Revision 1 keeps the escalation and makes the clock
-// complicit instead of resigning: it rang, failed, then
-// loyally overslept beside him. That owns the letting-him-
-// sleep half of the brief. Open question for a final pass:
-// is "loyally overslept" as sharp a last beat as the
-// resignation, or does owning the blame cost the laugh?
-// #2 and #4 own the blame more purely but are cleverer than
-// they are funny; #5/#9 are relatable but appliance-generic.
+// blame. Revision 1 made the clock complicit ("I loyally
+// overslept beside him", 161 chars): it owns the blame, but
+// the last beat goes soft — loyalty is a smile, resignation
+// is a laugh, and criterion 2 outranks criterion 3.
+// Revision 2 (final) keeps both: the note opens by formally
+// taking the blame ("blame me"), then the evidence convicts
+// the owner anyway, and the clock resigns on the spot. The
+// contradiction is the joke — an official statement that
+// accepts fault and quits in the same breath, which is also
+// exactly the smug ring the brief invites. Tightened
+// "remained" to "stayed" and "accept this as my resignation"
+// to "accept my resignation" so every word earns its place.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
 const line =
-  "Please excuse him: I rang at 7:00, woke the neighbours and a car alarm two streets away; he stayed professionally unconscious, so I loyally overslept beside him.";
+  "Please excuse him and blame me: I rang at 7:00, woke the neighbours and a car alarm two streets away; he alone stayed professionally unconscious, so accept my resignation.";
 
 // Contract: one line, 1-200 characters, not only white space.
 if (line.includes("\n") || line.includes("\r")) {
