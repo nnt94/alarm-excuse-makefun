@@ -50,6 +50,15 @@
 // nine minutes, "you looked peaceful", union/HR grievances,
 // PM instead of AM, cat, dream, pillow mercy.
 //
+// Revision 1 (after first v2 run, 174/200): the ladder's last
+// rung, "a car alarm", is singular and vague next to "the
+// neighbours" and "their dog", so the escalation peaks at the
+// dog and sags. "Three car alarms" makes the final rung the
+// biggest yet — one small clock setting off a street-wide
+// chain reaction — for five extra characters (179/200), still
+// comfortably inside the gate. Specific numbers read as
+// evidence in an official note, which suits the formal voice.
+//
 // Structure of the chosen line, beat by beat: formal opening
 // that takes the blame ("Please excuse him and blame me"),
 // evidence that convicts the owner anyway (the whole street
@@ -70,7 +79,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
 const line =
-  "Please excuse him and blame me: I rang at 7:00, woke the neighbours, their dog, and a car alarm; he alone stayed professionally unconscious, so I quit, effective immediately.";
+  "Please excuse him and blame me: I rang at 7:00, woke the neighbours, their dog, and three car alarms; he alone stayed professionally unconscious, so I quit, effective immediately.";
 
 // Contract: one line, 1-200 characters, not only white space.
 if (line.includes("\n") || line.includes("\r")) {
