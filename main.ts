@@ -1,5 +1,5 @@
 // Your Alarm Clock Writes Your Excuse Note — make.fun entry
-// "Professionally Unconscious" (draft v1).
+// "Professionally Unconscious" (revision 1).
 // Parent live verify ~15:15 VN 26/12/2026: fee null, accepting,
 // entries_made 0, field 0, pot $2.00 USDC, 5 paid places,
 // opened 15:06 VN 26/12, R1 cutoff 03:07 VN 27/12, deadline
@@ -45,16 +45,22 @@
 // 10. Trailer (124): To whom it may concern: I rang at 7:00,
 //     7:09 and 7:18; he treated each as a trailer and waited
 //     for the feature film at noon.
-// Draft pick #1: escalation is concrete (neighbours, a car
-// alarm two streets away), "professionally unconscious" is
-// the quotable phrase, and the resignation gives the note a
-// second punch. Worry for revision: the judge brief wants
-// the clock owning the blame, and #1 mostly blames the owner.
+// Draft v1 picked #1 for its concrete escalation and the
+// quotable "professionally unconscious", but it mostly blames
+// the owner, and criterion 3 wants the clock owning the
+// blame. Revision 1 keeps the escalation and makes the clock
+// complicit instead of resigning: it rang, failed, then
+// loyally overslept beside him. That owns the letting-him-
+// sleep half of the brief. Open question for a final pass:
+// is "loyally overslept" as sharp a last beat as the
+// resignation, or does owning the blame cost the laugh?
+// #2 and #4 own the blame more purely but are cleverer than
+// they are funny; #5/#9 are relatable but appliance-generic.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
 const line =
-  "Please excuse him: I rang at 7:00, woke the neighbours and a car alarm two streets away; he alone remained professionally unconscious, so accept this as my resignation.";
+  "Please excuse him: I rang at 7:00, woke the neighbours and a car alarm two streets away; he stayed professionally unconscious, so I loyally overslept beside him.";
 
 // Contract: one line, 1-200 characters, not only white space.
 if (line.includes("\n") || line.includes("\r")) {
